@@ -1,0 +1,19 @@
+# Ignore generated charts
+assets/
+*.png
+*.svg
+*.jpg
+
+# Julia cache
+*.ji
+*.cache/
+Manifest.toml
+
+# OS trash
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.log
