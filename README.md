@@ -1,6 +1,9 @@
-# 📊 Adaptive Job Scheduling with Failure Simulation
+# Adaptive Job Scheduling with Failure Simulation
 
 > An interactive GUI for multi-machine job scheduling with real-time failure simulation, dynamic rescheduling, and Gantt chart visualization — built in Julia.
+
+[![Julia](https://img.shields.io/badge/Julia-1.9+-9558B2?logo=julia&logoColor=white)](https://julialang.org/)
+[![JuMP](https://img.shields.io/badge/JuMP-Optimization-004225)](https://jump.dev/)
 
 ---
 
